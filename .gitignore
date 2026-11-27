@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated research files
+*_research_output.txt
+research_output.txt
+*_research_paper.txt
+
+# IDE settings
+.vscode/
