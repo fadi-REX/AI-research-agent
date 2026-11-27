@@ -118,25 +118,6 @@ PC monitors and save to a file
 
 The agent retrieves information using its available tools, generates a structured research report, and saves it to a local text file when requested.
 
-## Concepts Demonstrated
-
-- Large Language Models (LLMs)
-- AI Agents and Tool Calling
-- LangChain and LangGraph
-- Prompt Engineering
-- Structured Outputs with Pydantic
-- API Integration
-- Python File Handling
-- Error Handling and Retry Mechanisms
-
-## Future Improvements
-
-- Integrate additional search providers such as Tavily.
-- Improve source verification and citations.
-- Generate PDF and Markdown reports.
-- Add a graphical interface using Streamlit.
-- Implement conversation memory.
-- Integrate academic research sources such as arXiv.
 
 ## Challenges Encountered & Solutions
 
