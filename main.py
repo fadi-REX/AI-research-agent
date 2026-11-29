@@ -66,4 +66,4 @@ strresponse= parser.parse(response.get('messages')[-1].content)  #-1 to get the 
 try :
  print(strresponse)
 except Exception as e:
-   print('this is an error, u Stupid', e )
+   print('this is an error', e )

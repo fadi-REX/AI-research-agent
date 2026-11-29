@@ -32,8 +32,8 @@ def wikipedia_search(query: str) -> str:
     """Search Wikipedia for information about a given topic."""
     try:
      api_wrapper = WikipediaAPIWrapper(
-        top_k_results=1,
-        doc_content_chars_max=100
+        top_k_results=2,
+        doc_content_chars_max=2000
      )
 
      wiki_tool = WikipediaQueryRun(api_wrapper=api_wrapper)
